@@ -16,7 +16,7 @@ const SITE_LINKS = {
   artYoutube: "https://www.youtube.com/@lolduckydraws", // Dedicated art channel
   tiktok: "https://www.tiktok.com/@lolduckydraws",
   twitch: "https://www.twitch.tv/lolduckyyt",      // Replace with your Twitch channel (or leave as is)
-  instagram: "https://www.instagram.com/lolducky.yt",
+  instagram: "https://www.instagram.com/lolduckyyt",
   vgen: "https://vgen.co/lolduckyYT",
   terms: "https://lolduckyytcommision.carrd.co/#tos"
 };
@@ -103,7 +103,7 @@ function renderProjects(items) {
 
 function renderReviews() {
   if (!REVIEWS.length) {
-    reviewsGrid.innerHTML = '<div class="review-empty"><span class="review-mark">“</span><p>Your client feedback will appear here.</p><small>To add a review, open script.js and copy the example inside the REVIEWS section.</small></div>';
+    reviewsGrid.innerHTML = '<article class="review-card review-vgen-card"><div><div class="stars">★★★★★</div><p class="review-quote">A 5.0 average rating from clients on VGen.</p></div><div class="review-author">VGen <span>· 4 client reviews · 100% completion</span></div><a href="https://vgen.co/lolduckyYT" target="_blank" rel="noopener noreferrer">Read client reviews ↗</a></article>';
     return;
   }
   reviewsGrid.innerHTML = REVIEWS.map(review => `<article class="review-card reveal"><div><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p class="review-quote">“${safeText(review.quote)}”</p></div><div class="review-author">${safeText(review.name)} <span>· ${safeText(review.detail)}</span></div></article>`).join("");
@@ -188,6 +188,15 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
   document.documentElement.classList.add("js-reveal");
   document.querySelectorAll(".reveal").forEach(element => revealObserver.observe(element));
 }
+
+const scrollProgress = document.querySelector(".scroll-progress");
+function updateScrollProgress() {
+  const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+  const progress = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+  if (scrollProgress) scrollProgress.style.width = progress + "%";
+}
+window.addEventListener("scroll", updateScrollProgress, { passive: true });
+updateScrollProgress();
 
 document.getElementById("year").textContent = new Date().getFullYear();
 const menuButton = document.querySelector(".menu-toggle");
