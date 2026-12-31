@@ -12,7 +12,9 @@
 // ===== 1. YOUR LINKS — REPLACE THE URLS BELOW =====
 const SITE_LINKS = {
   discord: "https://discord.gg/kbpuqb2ZAn",       // Replace with your Discord server invite
-  youtube: "https://www.youtube.com/@lolduckyYT",   // Replace with your YouTube channel
+  youtube: "https://www.youtube.com/@lolduckyYT",   // Main creator channel
+  artYoutube: "https://www.youtube.com/@lolduckydraws", // Dedicated art channel
+  tiktok: "https://www.tiktok.com/@lolduckydraws",
   twitch: "https://www.twitch.tv/lolduckyyt",      // Replace with your Twitch channel (or leave as is)
   instagram: "https://www.instagram.com/lolduckyyt",
   vgen: "https://vgen.co/lolduckyYT",
@@ -46,6 +48,8 @@ function setLink(id, url) {
 }
 setLink("discordLink", SITE_LINKS.discord);
 setLink("youtubeLink", SITE_LINKS.youtube);
+setLink("artYoutubeLink", SITE_LINKS.artYoutube);
+setLink("tiktokLink", SITE_LINKS.tiktok);
 setLink("twitchLink", SITE_LINKS.twitch);
 setLink("instagramLink", SITE_LINKS.instagram);
 setLink("vgenLink", SITE_LINKS.vgen);
