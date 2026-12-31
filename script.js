@@ -70,7 +70,7 @@ function renderProjects(items) {
     const description = safeText(project.description);
     const image = safeText(project.image);
     return `<button class="work-card reveal visible" type="button" data-index="${index}" aria-label="View ${title}">
-      <span class="work-image">${image && !image.includes("ADD-ARTWORK-") ? `<img src="${image}" alt="${title}" loading="eager" onload="this.hidden=false;this.nextElementSibling.hidden=true" onerror="this.hidden=true;this.nextElementSibling.hidden=false">` : ""}<span class="work-placeholder" ${image && !image.includes("ADD-ARTWORK-") ? "hidden" : ""}><span>YOUR ARTWORK<br>GOES HERE</span><small>ADD IMAGE IN /assets</small></span></span>
+      <span class="work-image">${image && !image.includes("ADD-ARTWORK-") ? `<img src="${image}" alt="${title}" loading="eager">` : `<span class="work-placeholder"><span>YOUR ARTWORK<br>GOES HERE</span><small>ADD IMAGE IN /Assets</small></span>`}</span>
       <span class="work-meta"><span><strong>${title}</strong><small>${description}</small></span><b>↗</b></span>
     </button>`;
   }).join("");
