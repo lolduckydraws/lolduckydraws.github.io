@@ -14,20 +14,20 @@ const SITE_LINKS = {
   discord: "https://discord.gg/kbpuqb2ZAn",       // Replace with your Discord server invite
   youtube: "https://www.youtube.com/@lolduckyYT",   // Replace with your YouTube channel
   twitch: "https://www.twitch.tv/lolduckyyt",      // Replace with your Twitch channel (or leave as is)
-  instagram: "https://www.instagram.com/lolduckyyt"// Replace with your Instagram profile
+  instagram: "https://www.instagram.com/lolduckyyt",
+  vgen: "https://vgen.co/lolduckyYT",
+  terms: "https://lolduckyytcommision.carrd.co/#tos"
 };
 
 // ===== 2. YOUR ARTWORK — ADD IMAGES TO /assets =====
 // Example: image: "Assets/my-character-art.png"
 // Supported: .jpg, .jpeg, .png, .webp, .gif
-// Categories: illustration, minecraft, branding, thumbnails
+// Categories reflect the commissions Ducky actually offers — not the subject matter.
 const PROJECTS = [
-  { title: "Character illustration", category: "illustration", type: "Illustration", image: "Assets/ty.jpg", description: "A full body Roblox Avatar Commission." },
-  { title: "Minecraft creator artwork", category: "minecraft", type: "Minecraft", image: "Assets/itzrealme-2.png", description: "Replace with a short project description." },
-  { title: "Brand identity", category: "branding", type: "Branding", image: "Assets/ADD-ARTWORK-03.png", description: "Replace with a short project description." },
-  { title: "YouTube thumbnail", category: "thumbnails", type: "Thumbnail", image: "Assets/AsherLegendsyt.jpg", description: "Custom Thumbnail art commission." },
-  { title: "Character portrait", category: "illustration", type: "Illustration", image: "Assets/Aeithyfanart-1.png", description: "Get specialized art for your character like this." },
-  { title: "Community graphics", category: "branding", type: "Branding", image: "Assets/ADD-ARTWORK-06.png", description: "Lol i ran out of ideas" }
+  { title: "Character illustration", category: "character-art", type: "Character art", image: "Assets/ty.jpg", description: "A full-body character commission." },
+  { title: "Creator artwork", category: "creator-visuals", type: "Creator visuals", image: "Assets/itzrealme-2.png", description: "Custom artwork for an online creator." },
+  { title: "YouTube thumbnail", category: "creator-visuals", type: "Creator visuals", image: "Assets/AsherLegendsyt.jpg", description: "Custom thumbnail artwork." },
+  { title: "Character portrait", category: "character-art", type: "Character art", image: "Assets/Aeithyfanart-1.png", description: "A personalized character illustration." }
 ];
 
 // ===== 3. CLIENT REVIEWS — COPY ONE ENTRY TO ADD ANOTHER =====
@@ -48,6 +48,8 @@ setLink("discordLink", SITE_LINKS.discord);
 setLink("youtubeLink", SITE_LINKS.youtube);
 setLink("twitchLink", SITE_LINKS.twitch);
 setLink("instagramLink", SITE_LINKS.instagram);
+setLink("vgenLink", SITE_LINKS.vgen);
+setLink("termsLink", SITE_LINKS.terms);
 
 const grid = document.getElementById("workGrid");
 const reviewsGrid = document.getElementById("reviewsGrid");
