@@ -34,7 +34,7 @@ const PROJECTS = [
   { title: "Creator banner", category: "banners", type: "Banner", image: "Assets/nottfaded_bannerty.jpg", description: "Custom banner artwork." },
   { title: "Creator artwork", category: "illustrations", type: "Illustration", image: "Assets/Ashergoatedty.jpg", description: "Custom digital illustration." },
   { title: "Character artwork", category: "illustrations", type: "Illustration", image: "Assets/Dear_proto_ty.jpg", description: "Custom character artwork." },
-  { title: "Character artwork", category: "illustrations", type: "Illustration", image: "Assets/Isabannerty.jpg", description: "Custom digital illustration." },
+  { title: "Isa’s banner", category: "banners", type: "Banner", image: "Assets/Isabannerty.jpg", description: "Custom banner artwork featuring Isa’s character." },
   { title: "Character artwork", category: "illustrations", type: "Illustration", image: "Assets/Jbathty.jpg", description: "Custom digital illustration." },
   { title: "Character artwork", category: "illustrations", type: "Illustration", image: "Assets/Mugm__card-1.jpg", description: "Custom digital illustration." },
   { title: "Character artwork", category: "illustrations", type: "Illustration", image: "Assets/acceacty.png", description: "Custom digital illustration." },
