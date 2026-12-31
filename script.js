@@ -24,10 +24,10 @@ const SITE_LINKS = {
 const PROJECTS = [
   { title: "Character illustration", category: "illustration", type: "Illustration", image: "Assets/ty.jpg", description: "A full body Roblox Avatar Commission." },
   { title: "Minecraft creator artwork", category: "minecraft", type: "Minecraft", image: "Assets/itzrealme-2.png", description: "Replace with a short project description." },
-  { title: "Brand identity", category: "branding", type: "Branding", image: "assets/ADD-ARTWORK-03.png", description: "Replace with a short project description." },
-  { title: "YouTube thumbnail", category: "thumbnails", type: "Thumbnail", image: "Assets/AsherLegendsyt.png", description: "Custom Thumbnail art commission." },
+  { title: "Brand identity", category: "branding", type: "Branding", image: "Assets/ADD-ARTWORK-03.png", description: "Replace with a short project description." },
+  { title: "YouTube thumbnail", category: "thumbnails", type: "Thumbnail", image: "Assets/AsherLegendsyt.jpg", description: "Custom Thumbnail art commission." },
   { title: "Character portrait", category: "illustration", type: "Illustration", image: "Assets/Aeithyfanart-1.png", description: "Get specialized art for your character like this." },
-  { title: "Community graphics", category: "branding", type: "Branding", image: "assets/ADD-ARTWORK-06.png", description: "Lol i ran out of ideas" }
+  { title: "Community graphics", category: "branding", type: "Branding", image: "Assets/ADD-ARTWORK-06.png", description: "Lol i ran out of ideas" }
 ];
 
 // ===== 3. CLIENT REVIEWS — COPY ONE ENTRY TO ADD ANOTHER =====
