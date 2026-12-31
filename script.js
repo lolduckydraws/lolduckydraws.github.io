@@ -11,10 +11,10 @@
 
 // ===== 1. YOUR LINKS — REPLACE THE URLS BELOW =====
 const SITE_LINKS = {
-  discord: "https://discord.com/",       // Replace with your Discord server invite
-  youtube: "https://www.youtube.com/",   // Replace with your YouTube channel
-  twitch: "https://www.twitch.tv/",      // Replace with your Twitch channel (or leave as is)
-  instagram: "https://www.instagram.com/"// Replace with your Instagram profile
+  discord: "https://discord.gg/kbpuqb2ZAn",       // Replace with your Discord server invite
+  youtube: "https://www.youtube.com/@lolduckyYT",   // Replace with your YouTube channel
+  twitch: "https://www.twitch.tv/lolduckyyt",      // Replace with your Twitch channel (or leave as is)
+  instagram: "https://www.instagram.com/lolduckyyt"// Replace with your Instagram profile
 };
 
 // ===== 2. YOUR ARTWORK — ADD IMAGES TO /assets =====
