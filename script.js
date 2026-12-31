@@ -18,15 +18,15 @@ const SITE_LINKS = {
 };
 
 // ===== 2. YOUR ARTWORK — ADD IMAGES TO /assets =====
-// Example: image: "assets/my-character-art.png"
+// Example: image: "Assets/my-character-art.png"
 // Supported: .jpg, .jpeg, .png, .webp, .gif
 // Categories: illustration, minecraft, branding, thumbnails
 const PROJECTS = [
-  { title: "Character illustration", category: "illustration", type: "Illustration", image: "assets/ty.jpg", description: "A full body Roblox Avatar Commission." },
-  { title: "Minecraft creator artwork", category: "minecraft", type: "Minecraft", image: "assets/itzrealme-2.png", description: "Replace with a short project description." },
+  { title: "Character illustration", category: "illustration", type: "Illustration", image: "Assets/ty.jpg", description: "A full body Roblox Avatar Commission." },
+  { title: "Minecraft creator artwork", category: "minecraft", type: "Minecraft", image: "Assets/itzrealme-2.png", description: "Replace with a short project description." },
   { title: "Brand identity", category: "branding", type: "Branding", image: "assets/ADD-ARTWORK-03.png", description: "Replace with a short project description." },
-  { title: "YouTube thumbnail", category: "thumbnails", type: "Thumbnail", image: "assets/AsherLegendsyt.png", description: "Custom Thumbnail art commission." },
-  { title: "Character portrait", category: "illustration", type: "Illustration", image: "assets/Aeithyfanart-1.png", description: "Get specialized art for your character like this." },
+  { title: "YouTube thumbnail", category: "thumbnails", type: "Thumbnail", image: "Assets/AsherLegendsyt.png", description: "Custom Thumbnail art commission." },
+  { title: "Character portrait", category: "illustration", type: "Illustration", image: "Assets/Aeithyfanart-1.png", description: "Get specialized art for your character like this." },
   { title: "Community graphics", category: "branding", type: "Branding", image: "assets/ADD-ARTWORK-06.png", description: "Lol i ran out of ideas" }
 ];
 
