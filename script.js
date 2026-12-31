@@ -16,20 +16,38 @@ const SITE_LINKS = {
   artYoutube: "https://www.youtube.com/@lolduckydraws", // Dedicated art channel
   tiktok: "https://www.tiktok.com/@lolduckydraws",
   twitch: "https://www.twitch.tv/lolduckyyt",      // Replace with your Twitch channel (or leave as is)
-  instagram: "https://www.instagram.com/lolduckyyt",
+  instagram: "https://www.instagram.com/lolducky.yt",
   vgen: "https://vgen.co/lolduckyYT",
   terms: "https://lolduckyytcommision.carrd.co/#tos"
 };
 
-// ===== 2. YOUR ARTWORK — ADD IMAGES TO /assets =====
+// ===== 2. YOUR ARTWORK — ALL CURRENT ASSETS ARE INCLUDED BELOW =====
 // Example: image: "Assets/my-character-art.png"
 // Supported: .jpg, .jpeg, .png, .webp, .gif
 // Categories reflect the commissions Ducky actually offers — not the subject matter.
 const PROJECTS = [
-  { title: "Character illustration", category: "character-art", type: "Character art", image: "Assets/ty.jpg", description: "A full-body character commission." },
-  { title: "Creator artwork", category: "creator-visuals", type: "Creator visuals", image: "Assets/itzrealme-2.png", description: "Custom artwork for an online creator." },
-  { title: "YouTube thumbnail", category: "creator-visuals", type: "Creator visuals", image: "Assets/AsherLegendsyt.jpg", description: "Custom thumbnail artwork." },
-  { title: "Character portrait", category: "character-art", type: "Character art", image: "Assets/Aeithyfanart-1.png", description: "A personalized character illustration." }
+  { title: "Character illustration", category: "illustrations", type: "Illustration", image: "Assets/ty.jpg", description: "Custom character artwork." },
+  { title: "Creator character artwork", category: "illustrations", type: "Illustration", image: "Assets/itzrealme-2.png", description: "Character artwork for a creator." },
+  { title: "YouTube thumbnail", category: "thumbnails", type: "Thumbnail", image: "Assets/AsherLegendsyt.jpg", description: "Custom creator thumbnail artwork." },
+  { title: "Character portrait", category: "illustrations", type: "Illustration", image: "Assets/Aeithyfanart-1.png", description: "A detailed character illustration." },
+  { title: "Full body commission", category: "full-body", type: "Full body", image: "Assets/Full_body_Commission.jpg", description: "Full-body character commission." },
+  { title: "Creator banner", category: "banners", type: "Banner", image: "Assets/nottfaded_bannerty.jpg", description: "Custom banner artwork." },
+  { title: "Creator artwork", category: "illustrations", type: "Illustration", image: "Assets/Ashergoatedty.jpg", description: "Custom digital illustration." },
+  { title: "Character artwork", category: "illustrations", type: "Illustration", image: "Assets/Dear_proto_ty.jpg", description: "Custom character artwork." },
+  { title: "Character artwork", category: "illustrations", type: "Illustration", image: "Assets/Isabannerty.jpg", description: "Custom digital illustration." },
+  { title: "Character artwork", category: "illustrations", type: "Illustration", image: "Assets/Jbathty.jpg", description: "Custom digital illustration." },
+  { title: "Character artwork", category: "illustrations", type: "Illustration", image: "Assets/Mugm__card-1.jpg", description: "Custom digital illustration." },
+  { title: "Character artwork", category: "illustrations", type: "Illustration", image: "Assets/acceacty.png", description: "Custom digital illustration." },
+  { title: "Creator artwork", category: "illustrations", type: "Illustration", image: "Assets/asher_slime.jpg", description: "Custom creator artwork." },
+  { title: "Character artwork", category: "illustrations", type: "Illustration", image: "Assets/isabxdlol2ty.jpg", description: "Custom digital illustration." },
+  { title: "Creator character artwork", category: "illustrations", type: "Illustration", image: "Assets/mcpaaaaty.png", description: "Custom creator artwork." },
+  { title: "Character artwork", category: "illustrations", type: "Illustration", image: "Assets/polishsantaty.jpg", description: "Custom digital illustration." },
+  { title: "Character artwork", category: "illustrations", type: "Illustration", image: "Assets/rexytywithshirt-1.jpg", description: "Custom character artwork." },
+  { title: "Character artwork", category: "illustrations", type: "Illustration", image: "Assets/rizenty.png", description: "Custom digital illustration." },
+  { title: "Group illustration", category: "illustrations", type: "Illustration", image: "Assets/several_pplty.jpg", description: "Multi-character artwork." },
+  { title: "Character artwork", category: "illustrations", type: "Illustration", image: "Assets/stealthty.jpg", description: "Custom digital illustration." },
+  { title: "Character artwork", category: "illustrations", type: "Illustration", image: "Assets/uncosmoty.jpg", description: "Custom digital illustration." },
+  { title: "Artwork showcase", category: "other", type: "Other", image: "Assets/7e46645fe344cbefdcd9d8a84017f92d.webp", description: "A piece from the wider portfolio." }
 ];
 
 // ===== 3. CLIENT REVIEWS — COPY ONE ENTRY TO ADD ANOTHER =====
@@ -76,7 +94,7 @@ function renderProjects(items) {
     const description = safeText(project.description);
     const image = safeText(project.image);
     return `<button class="work-card reveal visible" type="button" data-index="${index}" aria-label="View ${title}">
-      <span class="work-image">${image && !image.includes("ADD-ARTWORK-") ? `<img src="${image}" alt="${title}" loading="eager">` : `<span class="work-placeholder"><span>YOUR ARTWORK<br>GOES HERE</span><small>ADD IMAGE IN /Assets</small></span>`}</span>
+      <span class="work-image">${image && !image.includes("ADD-ARTWORK-") ? `<img src="${image}" alt="${title}" loading="lazy" decoding="async">` : `<span class="work-placeholder"><span>YOUR ARTWORK<br>GOES HERE</span><small>ADD IMAGE IN /Assets</small></span>`}</span>
       <span class="work-meta"><span><strong>${title}</strong><small>${description}</small></span><b>↗</b></span>
     </button>`;
   }).join("");
