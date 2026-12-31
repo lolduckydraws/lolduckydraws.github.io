@@ -6,3 +6,6 @@
 
 /* Ensure the empty viewer placeholder never appears under a loaded image. */
 .lightbox-placeholder[hidden]{display:none!important}
+
+/* Respect the HTML hidden attribute even when component display rules are present. */
+[hidden]{display:none!important}
