@@ -109,6 +109,7 @@ function showProject() {
   const hasImage = project.image && !project.image.includes("ADD-ARTWORK-");
   lightboxImage.hidden = !hasImage;
   lightboxPlaceholder.hidden = hasImage;
+  lightboxPlaceholder.style.display = hasImage ? "none" : "grid";
   lightboxPlaceholder.textContent = hasImage ? "" : "Add your artwork file in the assets folder.";
   if (hasImage) { lightboxImage.src = project.image; lightboxImage.alt = project.title; }
 }
