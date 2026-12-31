@@ -112,12 +112,17 @@ function renderReviews() {
 renderProjects(PROJECTS);
 renderReviews();
 
-document.querySelectorAll(".filter").forEach(button => button.addEventListener("click", () => {
-  document.querySelectorAll(".filter").forEach(item => item.classList.remove("active"));
-  button.classList.add("active");
+// Only show category filters that currently have matching artwork.
+document.querySelectorAll(".filter").forEach(button => {
   const category = button.dataset.filter;
-  renderProjects(category === "all" ? PROJECTS : PROJECTS.filter(project => project.category === category));
-}));
+  const hasProjects = category === "all" || PROJECTS.some(project => project.category === category);
+  button.hidden = !hasProjects;
+  if (hasProjects) button.addEventListener("click", () => {
+    document.querySelectorAll(".filter").forEach(item => item.classList.remove("active"));
+    button.classList.add("active");
+    renderProjects(category === "all" ? PROJECTS : PROJECTS.filter(project => project.category === category));
+  });
+});
 
 const lightbox = document.getElementById("lightbox");
 const lightboxImage = document.getElementById("lightboxImage");
