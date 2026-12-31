@@ -12,3 +12,19 @@
 
 .lightbox-placeholder[hidden]{display:none!important}
 .lightbox-stage img[hidden]{display:none!important}
+
+/* Commission pricing and art-style panels */
+.price-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:48px}
+.price-card{padding:24px;background:#1a1d27;border:1px solid #ffffff12;min-height:190px;display:flex;flex-direction:column;align-items:flex-start}
+.price-type{font-size:9px;letter-spacing:1.5px;color:var(--gold)}
+.price-card h3{font:600 17px Manrope;margin:16px 0 7px}
+.price-card>strong{font:700 28px Manrope;color:#f0d18a}
+.price-card p{font-size:11px;line-height:1.7;color:var(--muted);margin:10px 0 0}
+.style-section{background:#11131a}
+.style-list{border-top:1px solid var(--line);margin-top:45px}
+.style-row{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.style-row h3{font:600 17px Manrope;margin:0}
+.style-row p{font-size:11px;color:var(--muted);margin:6px 0 0}
+.style-row>strong{font:700 18px Manrope;color:var(--gold);white-space:nowrap}
+@media(max-width:760px){.price-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.price-card{padding:17px;min-height:180px}.price-card h3{font-size:14px}.price-card>strong{font-size:24px}}
+@media(max-width:420px){.price-grid{grid-template-columns:1fr 1fr}.price-card{padding:14px}.price-card p{font-size:10px}}
