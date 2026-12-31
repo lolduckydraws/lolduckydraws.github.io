@@ -22,7 +22,7 @@ const SITE_LINKS = {
 // Supported: .jpg, .jpeg, .png, .webp, .gif
 // Categories: illustration, minecraft, branding, thumbnails
 const PROJECTS = [
-  { title: "Character illustration", category: "illustration", type: "Illustration", image: "assets/ty.png", description: "A full body Roblox Avatar Commission." },
+  { title: "Character illustration", category: "illustration", type: "Illustration", image: "assets/ty.jpg", description: "A full body Roblox Avatar Commission." },
   { title: "Minecraft creator artwork", category: "minecraft", type: "Minecraft", image: "assets/itzrealme-2.png", description: "Replace with a short project description." },
   { title: "Brand identity", category: "branding", type: "Branding", image: "assets/ADD-ARTWORK-03.png", description: "Replace with a short project description." },
   { title: "YouTube thumbnail", category: "thumbnails", type: "Thumbnail", image: "assets/AsherLegendsyt.png", description: "Custom Thumbnail art commission." },
