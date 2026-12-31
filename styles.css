@@ -28,3 +28,26 @@
 .style-row>strong{font:700 18px Manrope;color:var(--gold);white-space:nowrap}
 @media(max-width:760px){.price-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.price-card{padding:17px;min-height:180px}.price-card h3{font-size:14px}.price-card>strong{font-size:24px}}
 @media(max-width:420px){.price-grid{grid-template-columns:1fr 1fr}.price-card{padding:14px}.price-card p{font-size:10px}}
+
+/* Brand marks use official platform SVGs rather than text symbols. */
+.brand-icon{width:25px;height:25px;object-fit:contain;display:block;flex:0 0 25px}
+.vgen-icon{border-radius:5px}
+.creator-link{gap:17px}
+.creator-icon{display:none}
+.review-vgen-link{margin-top:22px;font-size:11px;color:var(--muted)}
+.review-vgen-link a{color:var(--gold)}
+/* A little more motion, while keeping it tasteful and mobile-friendly. */
+html{scroll-behavior:smooth}
+.scroll-progress{position:fixed;z-index:100;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,#d8b35e,#e8a5c7,#9bb8ed);box-shadow:0 0 12px #d8b35e66;pointer-events:none}
+body:before{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 12% 20%,#d6ae5510,transparent 38%),radial-gradient(ellipse at 88% 72%,#8f7acb0d,transparent 34%);animation:ambientDrift 22s ease-in-out infinite alternate}
+@keyframes ambientDrift{from{transform:translate3d(-1%,0,0) scale(1)}to{transform:translate3d(1.5%,-1%,0) scale(1.04)}}
+.work-card{transition:transform .45s cubic-bezier(.2,.7,.2,1),filter .45s}
+.work-card:hover{transform:translateY(-5px);filter:drop-shadow(0 12px 22px #0005)}
+.work-image{transition:border-color .4s,box-shadow .4s}
+.work-card:hover .work-image{border-color:#d7ad5570;box-shadow:0 10px 35px #0005}
+.price-card{transition:transform .35s,border-color .35s,background .35s}
+.price-card:hover{transform:translateY(-5px);border-color:#d7ad5570;background:#202432}
+.creator-link .brand-icon{transition:transform .3s}
+.creator-link:hover .brand-icon{transform:scale(1.12)}
+.js-reveal .reveal{transition:opacity .85s ease,transform .85s cubic-bezier(.16,1,.3,1)}
+@media(prefers-reduced-motion:reduce){body:before{animation:none}.work-card,.price-card{transition:none}}
